@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LunchOrder")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fa2e3134d7f43d0caf4a66400c9d926b8ddda713")]
 [assembly: System.Reflection.AssemblyProductAttribute("LunchOrder")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LunchOrder")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
