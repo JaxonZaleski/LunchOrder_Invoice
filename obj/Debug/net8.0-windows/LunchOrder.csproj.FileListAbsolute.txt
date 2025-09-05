@@ -1,0 +1,32 @@
+C:\Islam\Fall 2025\LunchOrder\LunchOrder\bin\Debug\net8.0-windows\LunchOrder.exe
+C:\Islam\Fall 2025\LunchOrder\LunchOrder\bin\Debug\net8.0-windows\LunchOrder.deps.json
+C:\Islam\Fall 2025\LunchOrder\LunchOrder\bin\Debug\net8.0-windows\LunchOrder.runtimeconfig.json
+C:\Islam\Fall 2025\LunchOrder\LunchOrder\bin\Debug\net8.0-windows\LunchOrder.dll
+C:\Islam\Fall 2025\LunchOrder\LunchOrder\bin\Debug\net8.0-windows\LunchOrder.pdb
+C:\Islam\Fall 2025\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.Form1.resources
+C:\Islam\Fall 2025\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.csproj.GenerateResource.cache
+C:\Islam\Fall 2025\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Islam\Fall 2025\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.AssemblyInfoInputs.cache
+C:\Islam\Fall 2025\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.AssemblyInfo.cs
+C:\Islam\Fall 2025\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.csproj.CoreCompileInputs.cache
+C:\Islam\Fall 2025\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.dll
+C:\Islam\Fall 2025\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\refint\LunchOrder.dll
+C:\Islam\Fall 2025\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.pdb
+C:\Islam\Fall 2025\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.genruntimeconfig.cache
+C:\Islam\Fall 2025\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\ref\LunchOrder.dll
+C:\Users\zales\OneDrive\Desktop\Code\ContemporaryProgramming\LunchOrder\LunchOrder\bin\Debug\net8.0-windows\LunchOrder.exe
+C:\Users\zales\OneDrive\Desktop\Code\ContemporaryProgramming\LunchOrder\LunchOrder\bin\Debug\net8.0-windows\LunchOrder.deps.json
+C:\Users\zales\OneDrive\Desktop\Code\ContemporaryProgramming\LunchOrder\LunchOrder\bin\Debug\net8.0-windows\LunchOrder.runtimeconfig.json
+C:\Users\zales\OneDrive\Desktop\Code\ContemporaryProgramming\LunchOrder\LunchOrder\bin\Debug\net8.0-windows\LunchOrder.dll
+C:\Users\zales\OneDrive\Desktop\Code\ContemporaryProgramming\LunchOrder\LunchOrder\bin\Debug\net8.0-windows\LunchOrder.pdb
+C:\Users\zales\OneDrive\Desktop\Code\ContemporaryProgramming\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.csproj.GenerateResource.cache
+C:\Users\zales\OneDrive\Desktop\Code\ContemporaryProgramming\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zales\OneDrive\Desktop\Code\ContemporaryProgramming\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.AssemblyInfoInputs.cache
+C:\Users\zales\OneDrive\Desktop\Code\ContemporaryProgramming\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.AssemblyInfo.cs
+C:\Users\zales\OneDrive\Desktop\Code\ContemporaryProgramming\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.csproj.CoreCompileInputs.cache
+C:\Users\zales\OneDrive\Desktop\Code\ContemporaryProgramming\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.dll
+C:\Users\zales\OneDrive\Desktop\Code\ContemporaryProgramming\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\refint\LunchOrder.dll
+C:\Users\zales\OneDrive\Desktop\Code\ContemporaryProgramming\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.pdb
+C:\Users\zales\OneDrive\Desktop\Code\ContemporaryProgramming\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.genruntimeconfig.cache
+C:\Users\zales\OneDrive\Desktop\Code\ContemporaryProgramming\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\ref\LunchOrder.dll
+C:\Users\zales\OneDrive\Desktop\Code\ContemporaryProgramming\LunchOrder\LunchOrder\obj\Debug\net8.0-windows\LunchOrder.JaxonZaleskiLunchOrderApp.resources
